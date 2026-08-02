@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Bangladesh — Discover the Land of Beauty</title>
+    <meta name="description" content="Plan your dream trip to Bangladesh. Explore Cox's Bazar, the Sundarbans, Sylhet tea gardens, and rich Bengali culture. Visa info, travel tips, and top destinations for foreign tourists.">
+    <meta name="keywords" content="Bangladesh tourism, visit Bangladesh, Cox's Bazar, Sundarbans, Sylhet, travel Bangladesh, Bangladesh visa, foreign tourist Bangladesh">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🇧🇩</span>
+                <span class="logo-text">Visit<span class="logo-highlight">Bangladesh</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#cuisine">Cuisine</a></li>
+                <li><a href="#visa">Visa Info</a></li>
+                <li><a href="#travel-tips">Travel Tips</a></li>
+                <li><a href="#plan" class="nav-cta">Plan Your Trip</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+                <source src="https://cdn.pixabay.com/video/2024/03/08/203281-921571792_large.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Welcome to</p>
+            <h1 class="hero-title">
+                <span class="title-letter" style="--delay: 0">B</span>
+                <span class="title-letter" style="--delay: 1">A</span>
+                <span class="title-letter" style="--delay: 2">N</span>
+                <span class="title-letter" style="--delay: 3">G</span>
+                <span class="title-letter" style="--delay: 4">L</span>
+                <span class="title-letter" style="--delay: 5">A</span>
+                <span class="title-letter" style="--delay: 6">D</span>
+                <span class="title-letter" style="--delay: 7">E</span>
+                <span class="title-letter" style="--delay: 8">S</span>
+                <span class="title-letter" style="--delay: 9">H</span>
+            </h1>
+            <p class="hero-tagline">The Land of Natural Beauty & Warm Hearts</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="700">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Rivers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="170">0</span><span class="stat-suffix">M</span>
+                    <span class="stat-label">Warm People</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">UNESCO Sites</span>
+                </div>
+            </div>
+            <a href="#destinations" class="hero-cta">
+                <span>Explore Destinations</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Discover</span>
+                <h2 class="section-title">Why <span class="text-gradient">Bangladesh</span>?</h2>
+                <p class="section-desc">A hidden gem of South Asia waiting to be explored — where ancient history meets breathtaking natural beauty.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up">
+                    <div class="about-icon">🏖️</div>
+                    <h3>World's Longest Beach</h3>
+                    <p>Cox's Bazar stretches 120 km along the Bay of Bengal — the longest unbroken natural sea beach on Earth.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="--delay: 0.1s">
+                    <div class="about-icon">🐅</div>
+                    <h3>Royal Bengal Tiger</h3>
+                    <p>The Sundarbans, the world's largest mangrove forest, is home to the majestic Royal Bengal Tiger and diverse wildlife.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="--delay: 0.2s">
+                    <div class="about-icon">🍛</div>
+                    <h3>Incredible Cuisine</h3>
+                    <p>Experience the rich flavors of Bengali cuisine — from legendary Hilsa fish to aromatic biryanis and sweets.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="--delay: 0.3s">
+                    <div class="about-icon">🕌</div>
+                    <h3>Rich Heritage</h3>
+                    <p>Three UNESCO World Heritage Sites, ancient Buddhist viharas, Mughal architecture, and a 4,000-year-old civilization.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="--delay: 0.4s">
+                    <div class="about-icon">🏔️</div>
+                    <h3>Hill Tracts & Lakes</h3>
+                    <p>The Chittagong Hill Tracts offer serene lakes, tribal cultures, and lush green mountains perfect for adventure.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="--delay: 0.5s">
+                    <div class="about-icon">💚</div>
+                    <h3>Warm Hospitality</h3>
+                    <p>Bangladeshi people are known worldwide for their incredible warmth, generosity, and welcoming nature to visitors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DESTINATIONS SECTION ==================== -->
+    <section id="destinations" class="section destinations-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Explore</span>
+                <h2 class="section-title">Top <span class="text-gradient">Destinations</span></h2>
+                <p class="section-desc">From pristine beaches to ancient mosques, discover the places that make Bangladesh unforgettable.</p>
+            </div>
+            <div class="destinations-grid">
+                <article class="dest-card dest-card-large" data-aos="fade-up">
+                    <div class="dest-img-wrapper">
+                        <img src="images/coxs-bazar.png" alt="Cox's Bazar — the world's longest natural sea beach" loading="lazy">
+                        <div class="dest-overlay"></div>
+                    </div>
+                    <div class="dest-content">
+                        <span class="dest-tag">🏖️ Beach Paradise</span>
+                        <h3>Cox's Bazar</h3>
+                        <p>The world's longest unbroken natural sea beach stretches 120 km. Watch spectacular sunsets, visit Inani Beach's coral stones, and explore Himchari waterfall.</p>
+                        <div class="dest-meta">
+                            <span>📍 Chittagong Division</span>
+                            <span>✈️ Cox's Bazar Airport</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="dest-card" data-aos="fade-up" style="--delay: 0.1s">
+                    <div class="dest-img-wrapper">
+                        <img src="images/sundarbans.png" alt="Sundarbans mangrove forest — home of the Royal Bengal Tiger" loading="lazy">
+                        <div class="dest-overlay"></div>
+                    </div>
+                    <div class="dest-content">
+                        <span class="dest-tag">🌿 UNESCO Heritage</span>
+                        <h3>The Sundarbans</h3>
+                        <p>The world's largest mangrove forest spans 10,000 sq km. Home to the Royal Bengal Tiger, saltwater crocodiles, and over 260 bird species.</p>
+                        <div class="dest-meta">
+                            <span>📍 Khulna Division</span>
+                            <span>🚢 Boat Tours Available</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="dest-card" data-aos="fade-up" style="--delay: 0.2s">
+                    <div class="dest-img-wrapper">
+                        <img src="images/sylhet.png" alt="Sylhet tea gardens — rolling hills of green tea plantations" loading="lazy">
+                        <div class="dest-overlay"></div>
+                    </div>
+                    <div class="dest-content">
+                        <span class="dest-tag">🍃 Nature Retreat</span>
+                        <h3>Sylhet Tea Gardens</h3>
+                        <p>Endless carpets of emerald tea gardens, stunning waterfalls like Ratargul (the only freshwater swamp forest), and mystical Jaflong stone collections.</p>
+                        <div class="dest-meta">
+                            <span>📍 Sylhet Division</span>
+                            <span>✈️ Osmani Airport</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="dest-card" data-aos="fade-up" style="--delay: 0.3s">
+                    <div class="dest-img-wrapper">
+                        <img src="images/rangamati.png" alt="Rangamati — serene Kaptai Lake and hill tracts" loading="lazy">
+                        <div class="dest-overlay"></div>
+                    </div>
+                    <div class="dest-content">
+                        <span class="dest-tag">🏔️ Hill Tracts</span>
+                        <h3>Rangamati</h3>
+                        <p>Crystal-clear Kaptai Lake, hanging bridge, tribal villages of the Chakma people, and the tranquil Shuvolong waterfall surrounded by hills.</p>
+                        <div class="dest-meta">
+                            <span>📍 Chittagong Division</span>
+                            <span>🚌 Road from Chittagong</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="dest-card" data-aos="fade-up" style="--delay: 0.4s">
+                    <div class="dest-img-wrapper">
+                        <img src="images/sixty-dome-mosque.png" alt="Sixty Dome Mosque — UNESCO World Heritage Site in Bagerhat" loading="lazy">
+                        <div class="dest-overlay"></div>
+                    </div>
+                    <div class="dest-content">
+                        <span class="dest-tag">🕌 UNESCO Heritage</span>
+                        <h3>Sixty Dome Mosque</h3>
+                        <p>A 15th-century masterpiece in Bagerhat — the largest medieval mosque in Bangladesh. UNESCO World Heritage Site showcasing Sultanate-era architecture.</p>
+                        <div class="dest-meta">
+                            <span>📍 Khulna Division</span>
+                            <span>🏛️ Built in 1459 AD</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CULTURE SECTION ==================== -->
+    <section id="culture" class="section culture-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experience</span>
+                <h2 class="section-title">Rich <span class="text-gradient">Culture & Traditions</span></h2>
+                <p class="section-desc">Bangladesh boasts a vibrant cultural heritage spanning thousands of years of art, music, literature, and celebration.</p>
+            </div>
+            <div class="culture-grid">
+                <div class="culture-item" data-aos="fade-right">
+                    <div class="culture-number">01</div>
+                    <div class="culture-content">
+                        <h3>Pohela Boishakh — Bengali New Year</h3>
+                        <p>Celebrated on April 14th, the entire country comes alive with colorful processions, traditional music, dance performances, and street fairs. The Mangal Shobhajatra in Dhaka is a UNESCO Intangible Cultural Heritage.</p>
+                    </div>
+                </div>
+                <div class="culture-item" data-aos="fade-left">
+                    <div class="culture-number">02</div>
+                    <div class="culture-content">
+                        <h3>Muslin — Legendary Fabric</h3>
+                        <p>Dhaka Muslin was once the world's finest fabric, so sheer that an entire sari could pass through a ring. This legendary textile, prized by Roman emperors and Mughal queens, is being revived in Bangladesh today.</p>
+                    </div>
+                </div>
+                <div class="culture-item" data-aos="fade-right">
+                    <div class="culture-number">03</div>
+                    <div class="culture-content">
+                        <h3>Baul Music & Folk Traditions</h3>
+                        <p>The mystical Baul musicians of Bengal sing of divine love and spiritual freedom. Recognized by UNESCO, their soulful songs and philosophy have influenced artists worldwide, including Nobel laureate Rabindranath Tagore.</p>
+                    </div>
+                </div>
+                <div class="culture-item" data-aos="fade-left">
+                    <div class="culture-number">04</div>
+                    <div class="culture-content">
+                        <h3>Rickshaw Art</h3>
+                        <p>Dhaka's vibrant cycle rickshaws are rolling art galleries, decorated with colorful paintings depicting cinema, nature, and city life. This unique folk art tradition makes Dhaka one of the most visually striking cities in the world.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CUISINE SECTION ==================== -->
+    <section id="cuisine" class="section cuisine-section">
+        <div class="container">
+            <div class="cuisine-layout">
+                <div class="cuisine-image" data-aos="fade-right">
+                    <img src="images/cuisine.png" alt="Traditional Bangladeshi cuisine spread" loading="lazy">
+                    <div class="cuisine-badge">
+                        <span class="badge-number">50+</span>
+                        <span class="badge-text">Traditional Dishes</span>
+                    </div>
+                </div>
+                <div class="cuisine-info" data-aos="fade-left">
+                    <span class="section-tag">Taste</span>
+                    <h2 class="section-title">Unforgettable <span class="text-gradient">Cuisine</span></h2>
+                    <p class="cuisine-desc">Bengali cuisine is a symphony of flavors — subtle spices, aromatic rice, freshwater fish, and sweets that will leave you craving more.</p>
+                    <div class="cuisine-list">
+                        <div class="cuisine-item">
+                            <span class="cuisine-emoji">🐟</span>
+                            <div>
+                                <h4>Hilsa Fish (Ilish)</h4>
+                                <p>The national fish, cooked in mustard sauce — a delicacy that defines Bengali identity.</p>
+                            </div>
+                        </div>
+                        <div class="cuisine-item">
+                            <span class="cuisine-emoji">🍚</span>
+                            <div>
+                                <h4>Kacchi Biryani</h4>
+                                <p>Dhaka's legendary slow-cooked mutton biryani with fragrant rice and potatoes.</p>
+                            </div>
+                        </div>
+                        <div class="cuisine-item">
+                            <span class="cuisine-emoji">🍮</span>
+                            <div>
+                                <h4>Roshogolla & Mishti</h4>
+                                <p>World-famous Bengali sweets made from cottage cheese, soaked in sugar syrup.</p>
+                            </div>
+                        </div>
+                        <div class="cuisine-item">
+                            <span class="cuisine-emoji">🫓</span>
+                            <div>
+                                <h4>Paratha & Bhaji</h4>
+                                <p>Flaky layered flatbread with spiced vegetable curry — the perfect street food breakfast.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BEST TIME TO VISIT ==================== -->
+    <section id="best-time" class="section besttime-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Plan</span>
+                <h2 class="section-title">Best Time to <span class="text-gradient">Visit</span></h2>
+                <p class="section-desc">Bangladesh has three main seasons. Choose the best time for your ideal experience.</p>
+            </div>
+            <div class="season-grid">
+                <div class="season-card season-best" data-aos="fade-up">
+                    <div class="season-badge">⭐ Best Season</div>
+                    <div class="season-icon">❄️</div>
+                    <h3>Winter (Nov — Feb)</h3>
+                    <p class="season-temp">15°C — 25°C</p>
+                    <p>Cool, dry, and perfect for sightseeing. The ideal season for visiting Cox's Bazar, the Sundarbans, and exploring cities comfortably.</p>
+                    <ul class="season-highlights">
+                        <li>Clear skies & pleasant weather</li>
+                        <li>Best for outdoor adventures</li>
+                        <li>Peak tourist season</li>
+                    </ul>
+                </div>
+                <div class="season-card" data-aos="fade-up" style="--delay: 0.1s">
+                    <div class="season-icon">☀️</div>
+                    <h3>Summer (Mar — May)</h3>
+                    <p class="season-temp">25°C — 40°C</p>
+                    <p>Hot and humid with occasional thunderstorms. Tropical fruits like mangoes and jackfruits are in season — a foodie's paradise.</p>
+                    <ul class="season-highlights">
+                        <li>Mango season 🥭</li>
+                        <li>Fewer tourists, lower prices</li>
+                        <li>Dramatic thunderstorms</li>
+                    </ul>
+                </div>
+                <div class="season-card" data-aos="fade-up" style="--delay: 0.2s">
+                    <div class="season-icon">🌧️</div>
+                    <h3>Monsoon (Jun — Oct)</h3>
+                    <p class="season-temp">25°C — 35°C</p>
+                    <p>Heavy rainfall transforms the landscape into a lush green paradise. Experience the raw beauty of riverine Bangladesh and dramatic skies.</p>
+                    <ul class="season-highlights">
+                        <li>Lush green landscapes</li>
+                        <li>Dramatic rain & clouds</li>
+                        <li>Unique photography opportunities</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VISA SECTION ==================== -->
+    <section id="visa" class="section visa-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Essential</span>
+                <h2 class="section-title">Visa <span class="text-gradient">Information</span></h2>
+                <p class="section-desc">Everything foreign tourists need to know about entering Bangladesh.</p>
+            </div>
+            <div class="visa-grid">
+                <div class="visa-card" data-aos="fade-up">
+                    <div class="visa-icon">📋</div>
+                    <h3>Visa on Arrival</h3>
+                    <p>Citizens of many countries can obtain a <strong>30-day tourist visa on arrival</strong> at Hazrat Shahjalal International Airport (Dhaka). A processing fee of approximately <strong>USD $51</strong> applies.</p>
+                </div>
+                <div class="visa-card" data-aos="fade-up" style="--delay: 0.1s">
+                    <div class="visa-icon">📄</div>
+                    <h3>Required Documents</h3>
+                    <ul class="visa-list">
+                        <li>Valid passport (6+ months validity)</li>
+                        <li>Return/onward flight ticket</li>
+                        <li>Hotel booking confirmation</li>
+                        <li>Proof of sufficient funds</li>
+                        <li>Two passport-size photographs</li>
+                    </ul>
+                </div>
+                <div class="visa-card" data-aos="fade-up" style="--delay: 0.2s">
+                    <div class="visa-icon">💡</div>
+                    <h3>Helpful Tips</h3>
+                    <ul class="visa-list">
+                        <li>Apply for e-Visa at <strong>visa.gov.bd</strong> for faster processing</li>
+                        <li>Carry printed copies of all documents</li>
+                        <li>Tourist visa can be extended at the Immigration Office in Dhaka</li>
+                        <li>No visa required for SAARC country nationals (up to 30 days)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TRAVEL TIPS SECTION ==================== -->
+    <section id="travel-tips" class="section tips-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Know Before You Go</span>
+                <h2 class="section-title">Travel <span class="text-gradient">Tips</span></h2>
+                <p class="section-desc">Practical information to make your Bangladesh trip smooth and enjoyable.</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card" data-aos="fade-up">
+                    <div class="tip-icon">💰</div>
+                    <h3>Currency</h3>
+                    <p>The <strong>Bangladeshi Taka (BDT)</strong> is the local currency. 1 USD ≈ 110-120 BDT. ATMs are available in cities. Carry cash for rural areas.</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" style="--delay: 0.05s">
+                    <div class="tip-icon">🗣️</div>
+                    <h3>Language</h3>
+                    <p><strong>Bengali (Bangla)</strong> is the national language. English is widely understood in cities, tourist areas, and hotels.</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" style="--delay: 0.1s">
+                    <div class="tip-icon">🚕</div>
+                    <h3>Transportation</h3>
+                    <p>Use <strong>ride-hailing apps</strong> (Pathao, Uber) in Dhaka. Trains, buses, and riverboats connect major cities. CNG auto-rickshaws are iconic.</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" style="--delay: 0.15s">
+                    <div class="tip-icon">📱</div>
+                    <h3>SIM Card & Internet</h3>
+                    <p>Get a local SIM (Grameenphone, Robi, Banglalink) at the airport. 4G coverage in cities. Register your phone IMEI on arrival.</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" style="--delay: 0.2s">
+                    <div class="tip-icon">👔</div>
+                    <h3>Dress Code</h3>
+                    <p>Bangladesh is a <strong>conservative Muslim-majority country</strong>. Modest clothing is recommended. Lightweight, breathable fabrics work best.</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" style="--delay: 0.25s">
+                    <div class="tip-icon">🏥</div>
+                    <h3>Health & Safety</h3>
+                    <p>Drink <strong>bottled water only</strong>. Carry basic medications. Travel insurance is highly recommended. Emergency number: <strong>999</strong>.</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" style="--delay: 0.3s">
+                    <div class="tip-icon">🔌</div>
+                    <h3>Electricity</h3>
+                    <p><strong>220V, 50Hz</strong>. Types C, D, G, and K sockets. Bring a universal adapter. Power outages may occur in rural areas.</p>
+                </div>
+                <div class="tip-card" data-aos="fade-up" style="--delay: 0.35s">
+                    <div class="tip-icon">🕐</div>
+                    <h3>Time Zone</h3>
+                    <p><strong>Bangladesh Standard Time (BST): UTC+6</strong>. No daylight saving time. Plan your travel connections accordingly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PLAN YOUR TRIP CTA ==================== -->
+    <section id="plan" class="section plan-section">
+        <div class="plan-bg"></div>
+        <div class="container">
+            <div class="plan-content" data-aos="fade-up">
+                <h2>Ready to Discover <span class="text-gradient">Bangladesh</span>?</h2>
+                <p>Start planning your unforgettable journey to the land of rivers, beauty, and warm hearts.</p>
+                <div class="plan-cards">
+                    <div class="plan-card">
+                        <div class="plan-card-icon">✈️</div>
+                        <h3>Getting There</h3>
+                        <p><strong>Hazrat Shahjalal International Airport (DAC)</strong> in Dhaka is the main international gateway. Airlines like Emirates, Singapore Airlines, Turkish Airlines, and Qatar Airways operate regular flights.</p>
+                    </div>
+                    <div class="plan-card">
+                        <div class="plan-card-icon">🏨</div>
+                        <h3>Where to Stay</h3>
+                        <p>From luxury hotels like <strong>Pan Pacific Sonargaon</strong> and <strong>Radisson Blu Dhaka</strong> to cozy boutique guesthouses and eco-resorts — options for every budget.</p>
+                    </div>
+                    <div class="plan-card">
+                        <div class="plan-card-icon">🗺️</div>
+                        <h3>Suggested Itinerary</h3>
+                        <p><strong>7-Day Classic Route:</strong> Dhaka (2 days) → Sylhet (2 days) → Cox's Bazar (2 days) → Sundarbans (1 day). Perfect for first-time visitors.</p>
+                    </div>
+                </div>
+                <div class="plan-cta-group">
+                    <a href="https://visa.gov.bd" target="_blank" rel="noopener" class="btn btn-primary">Apply for e-Visa</a>
+                    <a href="https://tourismboard.gov.bd" target="_blank" rel="noopener" class="btn btn-outline">Tourism Board</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">🇧🇩</span>
+                        <span class="logo-text">Visit<span class="logo-highlight">Bangladesh</span></span>
+                    </a>
+                    <p>Your gateway to discovering the untold beauty, rich culture, and warm hospitality of Bangladesh.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#culture">Culture</a></li>
+                        <li><a href="#cuisine">Cuisine</a></li>
+                        <li><a href="#visa">Visa Info</a></li>
+                        <li><a href="#travel-tips">Travel Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://visa.gov.bd" target="_blank" rel="noopener">e-Visa Portal</a></li>
+                        <li><a href="https://tourismboard.gov.bd" target="_blank" rel="noopener">Tourism Board</a></li>
+                        <li><a href="https://biman-airlines.com" target="_blank" rel="noopener">Biman Airlines</a></li>
+                        <li><a href="https://www.weather.gov.bd" target="_blank" rel="noopener">Weather Forecast</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Emergency Contacts</h4>
+                    <ul>
+                        <li>🚨 National Emergency: <strong>999</strong></li>
+                        <li>🚒 Fire Service: <strong>199</strong></li>
+                        <li>🏥 Ambulance: <strong>199</strong></li>
+                        <li>👮 Police: <strong>100</strong></li>
+                        <li>📞 Tourist Police: <strong>01769-690690</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Visit Bangladesh. Built with ❤️ for travelers worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
